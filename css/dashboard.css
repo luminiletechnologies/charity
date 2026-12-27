@@ -1,0 +1,61 @@
+.page-header {
+  background: linear-gradient(135deg, var(--river-blue), var(--river-dark));
+  color: var(--white); text-align: center; padding: 3.5rem 1rem;
+}
+.page-header h1 { font-size: 2.3rem; margin-bottom: 0.4rem; }
+.page-header p { opacity: 0.9; }
+
+.ledger-summary {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem;
+}
+.ledger-card {
+  background: var(--white); padding: 1.6rem; border-radius: 12px; text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+.ledger-card h3 { font-size: 1.6rem; color: var(--river-blue); }
+.ledger-card p { font-size: 0.85rem; color: var(--gray); }
+
+.flow-diagram {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.8rem;
+  flex-wrap: wrap; margin-top: 1.5rem;
+}
+.flow-step {
+  flex: 1; min-width: 180px; background: var(--white); padding: 1.4rem; border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06); position: relative;
+}
+.step-num {
+  display: inline-block; background: var(--sun-gold); color: var(--white);
+  width: 28px; height: 28px; line-height: 28px; border-radius: 50%;
+  text-align: center; font-weight: 800; font-size: 0.85rem; margin-bottom: 0.5rem;
+}
+.flow-arrow { font-size: 1.8rem; color: var(--river-blue); }
+
+.table-wrap { overflow-x: auto; background: var(--white); border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.06); }
+.ledger-table { width: 100%; border-collapse: collapse; }
+.ledger-table th, .ledger-table td {
+  padding: 0.9rem 1rem; text-align: left; border-bottom: 1px solid #eee; font-size: 0.92rem;
+}
+.ledger-table th { background: var(--river-blue); color: var(--white); }
+.badge { padding: 0.25rem 0.6rem; border-radius: 50px; font-size: 0.78rem; font-weight: 700; }
+.badge.success { background: #d1fae5; color: #065f46; }
+.badge.pending { background: #fef3c7; color: #92400e; }
+
+.receipt-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 1rem; }
+.receipt-card {
+  background: var(--white); padding: 1.5rem; border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+.receipt-card h4 { color: var(--river-blue); margin-bottom: 0.4rem; font-size: 1rem; }
+.receipt-card p { font-size: 0.88rem; color: var(--gray); margin-bottom: 1rem; }
+
+.btn-outline-dark {
+  display: inline-block; padding: 0.6rem 1.2rem; border-radius: 8px;
+  border: 2px solid var(--river-blue); color: var(--river-blue);
+  text-decoration: none; font-weight: 700;
+}
+.btn-outline-dark:hover { background: var(--river-blue); color: var(--white); }
+
+@media (max-width: 900px) {
+  .ledger-summary { grid-template-columns: 1fr 1fr; }
+  .receipt-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs Detail | Nzadi Community Aid Initiative</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/programs.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="brand">
+      <img src="images/LOGO1.jpg" alt="NCAI" class="brand-icon">
+      <div class="brand-text"><strong>Nzadi</strong><span>Community Aid Initiative</span></div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="programs.html" class="active">Programs</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="transparency.html">Transparency</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html" class="btn-gold">Donate Now</a>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1 id="catTitle">Programs</h1>
+    <p id="catTagline">Loading...</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div id="programList" class="subprogram-grid"></div>
+    </div>
+  </section>
+
+  <!-- PROGRAM DETAIL MODAL -->
+  <div class="modal-overlay" id="programModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="progClose">✕</button>
+      <div class="modal-body">
+        <span class="tag blue" id="progTag">Program</span>
+        <h2 id="progName">Program Name</h2>
+        <p class="prog-cost" id="progCost">Cost</p>
+        <p id="progSummary" class="prog-summary"></p>
+
+        <div class="prog-detail-block">
+          <h4>What this program does</h4>
+          <p id="progWhat"></p>
+        </div>
+        <div class="prog-detail-block">
+          <h4>Expected Impact</h4>
+          <p id="progImpact"></p>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" id="progDonate" class="btn-gold">Continue to Donate & Support</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-bottom" style="border:none;">
+      <p>© 2026 Nzadi Community Aid Initiative (NCAI).</p>
+    </div>
+  </footer>
+
+  <script src="js/programs-data.js"></script>
+  <script src="js/program-detail.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

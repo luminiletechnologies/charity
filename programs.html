@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs | Nzadi Community Aid Initiative</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/programs.css">
+  <link rel="icon" href="images/logo-icon.png">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="brand">
+    <img src="images/LOGO.jpg" alt="NCAI" class="brand-icon">
+    <div class="brand-text">
+      <strong>Nzadi</strong>
+      <span>Community Aid Initiative</span>
+    </div>
+  </a>
+
+  <!-- HAMBURGER BUTTON (mobile only) -->
+  <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="transparency.html">Transparency</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="donate.html" class="btn-gold">Donate Now</a>
+  </nav>
+</header>
+
+  <section class="page-header">
+    <h1>Our Programs</h1>
+    <p>Explore the river — filter by group and click any program to read details, see achievements, and support.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- FILTER TABS -->
+      <div class="program-filters">
+        <button class="filter-btn active" data-filter="all">All Programs</button>
+        <button class="filter-btn" data-filter="girl-child">Girl Child</button>
+        <button class="filter-btn" data-filter="boy-child">Boy Child</button>
+        <button class="filter-btn" data-filter="youth">Youth</button>
+        <button class="filter-btn" data-filter="young-mothers">Young Mothers</button>
+        <button class="filter-btn" data-filter="community">Community</button>
+      </div>
+
+      <!-- PROGRAM CARDS GRID (rendered by JS) -->
+      <div class="program-grid" id="programGrid"></div>
+
+    </div>
+  </section>
+
+  <!-- PROGRAM DETAIL MODAL -->
+  <div class="modal-overlay" id="programModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="progClose">✕</button>
+
+      <img id="modalProgramImage" src="" alt="Program image" class="modal-program-img">
+
+      <div class="modal-body">
+        <span class="tag blue" id="modalCategoryTag">Category</span>
+        <h2 id="modalProgramName">Program Name</h2>
+        <p class="prog-cost" id="modalProgramCost">Cost</p>
+        <p id="modalProgramSummary" class="prog-summary"></p>
+
+        <div class="prog-detail-block">
+          <h4>What This Program Does</h4>
+          <p id="modalProgramWhat"></p>
+        </div>
+
+        <div class="prog-detail-block">
+          <h4>Achievements So Far</h4>
+          <ul id="modalProgramAchievements" class="achievement-list"></ul>
+        </div>
+
+        <div class="prog-detail-block">
+          <h4>Expected Impact</h4>
+          <p id="modalProgramImpact"></p>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" id="modalProgramDonate" class="btn-gold">Donate to This Program</a>
+          <a href="gallery.html" class="btn-outline-dark">See Photos in Gallery</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Nzadi Community Aid Initiative</h3>
+        <p><em>"Rain becomes a river. A river becomes life."</em></p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="programs.html">Programs</a><br>
+        <a href="gallery.html">Gallery</a><br>
+        <a href="transparency.html">Transparency</a><br>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: info@nzadi.org</p>
+        <p>Uganda · East Africa → Africa</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nzadi Community Aid Initiative (NCAI). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/programs-data.js"></script>
+  <script src="js/programs.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

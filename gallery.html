@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Nzadi Community Aid Initiative</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <link rel="icon" href="images/logo-icon.png">
+</head>
+<body>
+
+  <header class="navbar">
+  <a href="index.html" class="brand">
+    <img src="images/LOGO.jpg" alt="NCAI" class="brand-icon">
+    <div class="brand-text">
+      <strong>Nzadi</strong>
+      <span>Community Aid Initiative</span>
+    </div>
+  </a>
+
+  <!-- HAMBURGER BUTTON (mobile only) -->
+  <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="transparency.html">Transparency</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="donate.html" class="btn-gold">Donate Now</a>
+  </nav>
+</header>
+
+  <section class="page-header">
+    <h1>Impact Gallery</h1>
+    <p>See the river flowing — photos and videos from real communities.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- FILTER TABS -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="image">Images</button>
+        <button class="filter-btn" data-filter="video">Videos</button>
+      </div>
+
+      <!-- MIXED GRID -->
+      <div class="gallery-grid" id="galleryGrid">
+
+        <!-- IMAGE POST WITH 1 MAIN + 4 SUB IMAGES -->
+        <div class="gallery-card"
+             data-type="image"
+             data-title="Pad Distribution — Rural School A"
+             data-location="Eastern Uganda"
+             data-date="12 Jan 2026"
+             data-program="Girl Child"
+             data-donate-type="girl"
+             data-donate-amount="6000"
+             data-caption="85 girls received 12 months of sanitary pads. Attendance rose from 72% to 94%. Here is the full day in 5 photos."
+             data-receipt="transparency.html"
+             data-images='[
+               "images/gallery/pads-1.jpg",
+               "images/gallery/pads-2.jpg",
+               "images/gallery/pads-3.jpg",
+               "images/gallery/pads-4.jpg",
+               "images/gallery/pads-5.jpg"
+             ]'>
+          <div class="media-badge">📷 5 Photos</div>
+          <img src="images/gallery/pads-1.jpg" alt="Pad distribution main photo">
+          <div class="gallery-meta">
+            <span class="tag blue">Girl Child</span>
+            <h4>Pad Distribution — Rural School A</h4>
+            <p>Eastern Uganda · 12 Jan 2026</p>
+          </div>
+        </div>
+
+        <!-- VIDEO POST -->
+        <div class="gallery-card"
+             data-type="video"
+             data-title="Pad Distribution Day — Full Story"
+             data-location="Eastern Uganda"
+             data-date="12 Jan 2026"
+             data-program="Girl Child"
+             data-donate-type="girl"
+             data-donate-amount="6000"
+             data-caption="Watch the girls receive their pads and hear from the head teacher."
+             data-youtube="https://www.youtube.com/embed/YOUR_VIDEO_ID_1"
+             data-thumb="images/gallery/video-thumb-1.jpg">
+          <div class="media-badge video">▶ Video</div>
+          <div class="video-thumb-wrap">
+            <img src="images/gallery/video-thumb-1.jpg" alt="Video thumbnail">
+            <span class="play-btn">▶</span>
+          </div>
+          <div class="gallery-meta">
+            <span class="tag blue">Girl Child</span>
+            <h4>Pad Distribution Day — Full Story</h4>
+            <p>2:15 · 12 Jan 2026</p>
+          </div>
+        </div>
+
+        <!-- IMAGE POST WITH 1 MAIN + 4 SUB IMAGES -->
+        <div class="gallery-card"
+             data-type="image"
+             data-title="Young Mothers Skills Workshop"
+             data-location="Central Uganda"
+             data-date="08 Jan 2026"
+             data-program="Young Mothers"
+             data-donate-type="mothers"
+             data-donate-amount="20000"
+             data-caption="25 young mothers completed tailoring and baking training. 18 started small income groups."
+             data-receipt="transparency.html"
+             data-images='[
+               "images/gallery/mothers-1.jpg",
+               "images/gallery/mothers-2.jpg",
+               "images/gallery/mothers-3.jpg",
+               "images/gallery/mothers-4.jpg",
+               "images/gallery/mothers-5.jpg"
+             ]'>
+          <div class="media-badge">📷 5 Photos</div>
+          <img src="images/gallery/mothers-1.jpg" alt="Young mothers workshop main photo">
+          <div class="gallery-meta">
+            <span class="tag green">Young Mothers</span>
+            <h4>Young Mothers Skills Workshop</h4>
+            <p>Central Uganda · 08 Jan 2026</p>
+          </div>
+        </div>
+
+        <!-- VIDEO POST -->
+        <div class="gallery-card"
+             data-type="video"
+             data-title="Young Mothers Graduation"
+             data-location="Central Uganda"
+             data-date="08 Jan 2026"
+             data-program="Young Mothers"
+             data-donate-type="mothers"
+             data-donate-amount="20000"
+             data-caption="Hear the mothers share how skills training changed their income."
+             data-youtube="https://www.youtube.com/embed/YOUR_VIDEO_ID_2"
+             data-thumb="images/gallery/video-thumb-2.jpg">
+          <div class="media-badge video">▶ Video</div>
+          <div class="video-thumb-wrap">
+            <img src="images/gallery/video-thumb-2.jpg" alt="Video thumbnail">
+            <span class="play-btn">▶</span>
+          </div>
+          <div class="gallery-meta">
+            <span class="tag green">Young Mothers</span>
+            <h4>Young Mothers Graduation</h4>
+            <p>3:40 · 08 Jan 2026</p>
+          </div>
+        </div>
+
+        <!-- IMAGE POST (single image) -->
+        <div class="gallery-card"
+             data-type="image"
+             data-title="Boy Child Mentorship Session"
+             data-location="Northern Uganda"
+             data-date="03 Jan 2026"
+             data-program="Boy Child"
+             data-donate-type="boy"
+             data-donate-amount="15000"
+             data-caption="120 boys attended life-skills and school-retention mentorship."
+             data-receipt="transparency.html"
+             data-images='["images/gallery/boys-1.jpg"]'>
+          <div class="media-badge">📷 1 Photo</div>
+          <img src="images/gallery/boys-1.jpg" alt="Boy child mentorship">
+          <div class="gallery-meta">
+            <span class="tag gold">Boy Child</span>
+            <h4>Boy Child Mentorship Session</h4>
+            <p>Northern Uganda · 03 Jan 2026</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="galleryModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">✕</button>
+
+      <!-- MEDIA AREA -->
+      <div class="modal-media" id="modalMedia">
+        <!-- For images -->
+        <div id="imageViewer" class="image-viewer">
+          <button class="nav-arrow left" id="prevImg">‹</button>
+          <img id="modalMainImage" src="" alt="Impact image">
+          <button class="nav-arrow right" id="nextImg">›</button>
+          <div class="img-counter" id="imgCounter">1 / 5</div>
+        </div>
+
+        <!-- Sub-image thumbnails -->
+        <div class="sub-thumbs" id="subThumbs"></div>
+
+        <!-- For videos -->
+        <div id="videoViewer" class="video-viewer" style="display:none;">
+          <iframe id="modalVideo" src="" allowfullscreen title="Impact video"></iframe>
+        </div>
+      </div>
+
+      <!-- STORY BODY -->
+      <div class="modal-body">
+        <span class="tag blue" id="modalTag">Program</span>
+        <h3 id="modalTitle">Title</h3>
+        <p class="modal-loc" id="modalMeta">Location · Date</p>
+        <p id="modalCaption">Caption...</p>
+        <div class="modal-actions">
+          <a href="#" id="modalReceipt" class="btn-outline-dark">View Receipt / Ledger</a>
+          <a href="#" id="modalDonate" class="btn-gold">Continue to Donate & Support</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Nzadi Community Aid Initiative</h3>
+        <p><em>"Rain becomes a river. A river becomes life."</em></p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="programs.html">Programs</a><br>
+        <a href="gallery.html">Gallery</a><br>
+        <a href="transparency.html">Transparency</a><br>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: info@nzadi.org</p>
+        <p>Uganda · East Africa → Africa</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nzadi Community Aid Initiative (NCAI). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
