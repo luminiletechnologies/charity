@@ -15,6 +15,16 @@
 .ledger-card h3 { font-size: 1.6rem; color: var(--river-blue); }
 .ledger-card p { font-size: 0.85rem; color: var(--gray); }
 
+.privacy-note {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin-top: 1rem;
+  background: #fef3c7;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border-left: 4px solid var(--sun-gold);
+}
 .flow-diagram {
   display: flex; align-items: center; justify-content: space-between; gap: 0.8rem;
   flex-wrap: wrap; margin-top: 1.5rem;

@@ -20,7 +20,6 @@
     </div>
   </a>
 
-  <!-- HAMBURGER BUTTON (mobile only) -->
   <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false">
     <span></span>
     <span></span>
@@ -31,7 +30,7 @@
     <a href="index.html">Home</a>
     <a href="programs.html">Programs</a>
     <a href="gallery.html">Gallery</a>
-    <a href="transparency.html">Transparency</a>
+    <a href="transparency.html" class="active">Transparency</a>
     <a href="about.html">About</a>
     <a href="leadership.html">Leadership</a>
     <a href="contact.html">Contact</a>
@@ -44,12 +43,13 @@
     <p>Every drop tracked. Every shilling accounted for.</p>
   </section>
 
+  <!-- SUMMARY: no total money shown -->
   <section class="section section-sand">
     <div class="container">
       <div class="ledger-summary">
         <div class="ledger-card">
-          <h3 id="totalDonated">0 UGX</h3>
-          <p>Total Donations Received</p>
+          <h3>Live</h3>
+          <p>Donations Received & Tracked</p>
         </div>
         <div class="ledger-card">
           <h3 id="totalPads">0</h3>
@@ -64,6 +64,9 @@
           <p>Receipts Published</p>
         </div>
       </div>
+      <p class="privacy-note">
+        🔒 For the security of our team and donors, we do not publish total cash balances or individual donation amounts. Every purchase and distribution is still fully receipted and tracked.
+      </p>
     </div>
   </section>
 
@@ -98,41 +101,42 @@
     </div>
   </section>
 
+  <!-- PUBLIC TRANSACTIONS: amounts hidden -->
   <section class="section section-sand">
     <div class="container">
-      <h2 class="section-title left">Recent Public Transactions</h2>
+      <h2 class="section-title left">Recent Public Activity</h2>
+      <p class="section-sub left">We protect donor privacy — exact amounts are kept private, but every action and receipt is public.</p>
       <div class="table-wrap">
         <table class="ledger-table">
           <thead>
             <tr>
               <th>Date</th>
-              <th>Donor / Source</th>
-              <th>Amount</th>
-              <th>Used For</th>
+              <th>Donor</th>
+              <th>Type</th>
+              <th>Program</th>
               <th>Status</th>
             </tr>
           </thead>
           <tbody id="ledgerBody">
-            <!-- Dummy rows for frontend demo; Django will replace later -->
             <tr>
               <td>2026-01-12</td>
               <td>Anonymous</td>
-              <td>50,000 UGX</td>
-              <td>100 Pads → Rural School A</td>
+              <td>Physical (Pads)</td>
+              <td>Girl Child</td>
               <td><span class="badge success">Receipt ✅</span></td>
             </tr>
             <tr>
               <td>2026-01-10</td>
               <td>Donor #1024</td>
-              <td>6,000 UGX</td>
-              <td>Sponsor 1 Girl (12 months)</td>
+              <td>Cash Donation</td>
+              <td>Girl Child — Sponsor 1 Girl</td>
               <td><span class="badge success">Receipt ✅</span></td>
             </tr>
             <tr>
               <td>2026-01-08</td>
               <td>Donor #987</td>
-              <td>100,000 UGX</td>
-              <td>50 Pads + 2 Skills Workshops</td>
+              <td>Cash Donation</td>
+              <td>Young Mothers</td>
               <td><span class="badge pending">Distribution soon</span></td>
             </tr>
           </tbody>
@@ -144,7 +148,7 @@
   <section class="section">
     <div class="container">
       <h2 class="section-title left">Receipt Vault</h2>
-      <p class="section-sub left">Download actual purchase and distribution proofs.</p>
+      <p class="section-sub left">Download actual purchase and distribution proofs. Bank details are blurred for security.</p>
       <div class="receipt-grid">
         <div class="receipt-card">
           <h4>Purchase Receipt — Pads (Jan 2026)</h4>
@@ -174,9 +178,10 @@
       <div>
         <h4>Quick Links</h4>
         <a href="programs.html">Programs</a><br>
-        <a href="gallery.html">Gallery</a>
+        <a href="gallery.html">Gallery</a><br>
         <a href="transparency.html">Transparency</a><br>
         <a href="about.html">About & Constitution</a><br>
+        <a href="leadership.html">Leadership</a><br>
         <a href="contact.html">Contact</a>
       </div>
       <div>
@@ -190,7 +195,7 @@
     </div>
   </footer>
 
-  <script src="js/dashboard.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
 </body>
 </html>
